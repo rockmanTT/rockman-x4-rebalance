@@ -1,0 +1,31 @@
+# Disc images, archives, emulator state, and local media
+*.bin
+*.cue
+*.iso
+*.chd
+*.7z
+*.zip
+*.rar
+*.sav
+*.state
+*.mcd
+*.mp3
+*.mp4
+
+# Generated files and local reference material
+/build/
+/work/
+/tools/data/
+/undub_mod/
+/mockup/
+/pv/
+/dc_charge_hitbox*.png
+
+# Local settings and conversation archives
+/.claude/
+/docs/GPT_프로젝트_복기.md
+/docs/3자_총평_및_대화압축.md
+.env
+.env.*
+__pycache__/
+*.py[cod]
